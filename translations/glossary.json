@@ -1,7 +1,41 @@
 {
   "version": "1.0.0",
-  "style": "分层中文黄文/网文风（日常去翻译腔 / 亲密香艳流畅 / 粗口按角色与场景分级）",
+  "style": "维持A档基线（分层中文黄文/网文风），按角色性格与场景标签区分露骨度（crude/支配/施虐/放荡/hatefuck下沉至B-C档，shy/date/非crude收敛柔和）",
   "sourceTag": "v0.8.5e-1.0.0",
+  "persona_explicitness_rules": {
+    "explicit_bc_tier": {
+      "triggers": [
+        "inclinations: \"crude\"",
+        "inclinations: \"just_dominant\" / \"Dominant\" / \"Breaker\" / \"Sadist\" / \"forceful\"",
+        "inclinations: \"slut\" / \"forward\"",
+        "desiredrelationships: [\"hatefuck\"]",
+        "coerced / 粗暴分支"
+      ],
+      "register": "B-C档（Tier 4 直白粗粝）",
+      "preferred_terms": ["鸡巴", "骚屄", "大奶子", "骚屁眼", "浓精", "淫水", "操", "干", "捅", "灌满", "吃鸡巴", "狠怼"]
+    },
+    "baseline_a_tier": {
+      "triggers": [
+        "默认无特殊性格限定分支",
+        "desiredrelationships: [\"fuckbuddy\"]",
+        "inclinations: \"Soft Dom\"",
+        "Makeout / Encounter 默认分支",
+        "database_sex.js 体位/动作/玩具描述"
+      ],
+      "register": "A档（Tier 2-3 香艳流畅网文风）",
+      "preferred_terms": ["肉棒", "小穴", "花蒂", "龟头", "精液", "奶子", "吞吐", "抽送", "绞紧", "低喘"]
+    },
+    "restrained_soft_tier": {
+      "triggers": [
+        "_attitude_shy / _attitude_sub（非粗俗顺从）",
+        "noinclinations: \"crude\"",
+        "inclinations: \"chaste\" / \"shy\"",
+        "desiredrelationships: [\"date\"]"
+      ],
+      "register": "收敛（Tier 1-2 羞怯温柔）",
+      "preferred_terms": ["轻喘", "低吟", "耳根发红", "微颤", "贴紧", "摩挲", "小声"]
+    }
+  },
   "anatomy_by_register": [
     {
       "en": "breasts",
