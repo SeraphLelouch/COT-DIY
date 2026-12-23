@@ -1,0 +1,228 @@
+{
+  "version": "1.0.0",
+  "style": "分层中文黄文/网文风（日常去翻译腔 / 亲密香艳流畅 / 粗口按角色与场景分级）",
+  "sourceTag": "v0.8.5e-1.0.0",
+  "anatomy_by_register": [
+    {
+      "en": "breasts",
+      "source": "database_dialogue.js",
+      "upstream": "胸",
+      "tier1_2": "胸 / 双峰 / 胸口",
+      "tier3": "雪乳 / 奶子 / 饱满双乳",
+      "tier4": "奶子 / 大奶"
+    },
+    {
+      "en": "tits",
+      "source": "database_dialogue.js",
+      "upstream": "奶子（部分台词混用“大波波/好棒棒”）",
+      "tier1_2": "奶子",
+      "tier3": "奶子 / 美乳 / 软肉",
+      "tier4": "奶子 / 骚奶"
+    },
+    {
+      "en": "pussy",
+      "source": "database_dialogue.js",
+      "upstream": "小穴 / 穴",
+      "tier1_2": "私处 / 下身",
+      "tier3": "小穴 / 花穴 / 湿穴 / 嫩穴",
+      "tier4": "骚穴 / 骚屄"
+    },
+    {
+      "en": "cunt",
+      "source": "database_dialogue.js",
+      "upstream": "屄",
+      "tier1_2": "—",
+      "tier3": "紧致肉穴",
+      "tier4": "屄 / 骚屄 / 烂屄（视hatefuck语境）"
+    },
+    {
+      "en": "cock",
+      "source": "database_dialogue.js",
+      "upstream": "鸡巴",
+      "tier1_2": "下面 / 那玩意",
+      "tier3": "肉棒 / 阳具 / 粗长肉棒",
+      "tier4": "鸡巴 / 大鸡巴 / 肉屌"
+    },
+    {
+      "en": "clit",
+      "source": "EncounterActs",
+      "upstream": "<<clit>>",
+      "tier1_2": "敏感点",
+      "tier3": "阴蒂 / 花蒂 / 小核",
+      "tier4": "阴蒂 / 骚豆子"
+    },
+    {
+      "en": "anus",
+      "source": "EncounterActs",
+      "upstream": "<<anus>> / 屁穴",
+      "tier1_2": "后面 / 后庭",
+      "tier3": "后穴 / 菊穴 / 肛口",
+      "tier4": "屁眼 / 骚屁眼"
+    }
+  ],
+  "positions_and_acts": [
+    {
+      "en": "missionary",
+      "source": "database_sex.js",
+      "upstream": "label: 传教士 / cn_name: 配种",
+      "recommended": "传教士式（修正错位的 cn_name「配种」）"
+    },
+    {
+      "en": "perched",
+      "source": "database_sex.js",
+      "upstream": "背坐式",
+      "recommended": "跨坐式 / 骑坐"
+    },
+    {
+      "en": "perched oral service",
+      "source": "database_sex.js",
+      "upstream": "坐姿口交",
+      "recommended": "跪地仰口（坐姿侍奉）"
+    },
+    {
+      "en": "underneath oral service",
+      "source": "database_sex.js",
+      "upstream": "下位口交服务",
+      "recommended": "胯下仰口 / 俯身口交"
+    },
+    {
+      "en": "standing spoon",
+      "source": "database_sex.js",
+      "upstream": "站立侧入式",
+      "recommended": "站立背入"
+    },
+    {
+      "en": "against the wall from behind",
+      "source": "database_sex.js",
+      "upstream": "靠墙后入式",
+      "recommended": "抵墙后入"
+    },
+    {
+      "en": "prone bone",
+      "source": "database_sex.js",
+      "upstream": "俯卧后入式",
+      "recommended": "趴卧压干 / 俯卧后入"
+    },
+    {
+      "en": "double decker",
+      "source": "database_sex.js",
+      "upstream": "双层后背体位",
+      "recommended": "叠体后入"
+    },
+    {
+      "en": "lap-riding",
+      "source": "database_sex.js",
+      "upstream": "跨坐骑乘式 / 跨坐大腿",
+      "recommended": "坐怀骑乘"
+    },
+    {
+      "en": "laid across",
+      "source": "database_sex.js",
+      "upstream": "交叉仰卧",
+      "recommended": "横卧交叠"
+    },
+    {
+      "en": "kneeling underneath",
+      "source": "database_sex.js",
+      "upstream": "跪在下面",
+      "recommended": "跪伏身下"
+    },
+    {
+      "en": "seated",
+      "source": "database_sex.js",
+      "upstream": "坐位 / 坐着",
+      "recommended": "坐姿 / 端坐"
+    }
+  ],
+  "fluids_and_orgasm": [
+    {
+      "en": "cum (noun)",
+      "upstream": "精液 / 液体",
+      "recommended": "精液 / 浓精（男）/ 蜜液、淫水（女），避免笼统翻成“液体”"
+    },
+    {
+      "en": "cum (verb)",
+      "upstream": "射 / 高潮",
+      "recommended": "射了 / 泄出来 / 喷涌而出（男）；到了 / 高潮了 / 泄身（女）"
+    },
+    {
+      "en": "swallowing cum",
+      "upstream": "吞咽温热浓稠的液体",
+      "recommended": "吞下滚烫浓稠的精液 / 一口口咽下去"
+    },
+    {
+      "en": "moan / groan deeply",
+      "upstream": "爽得嘶吼 / 低声嘶吼",
+      "recommended": "低吟 / 轻喘 / 喉间滚出闷哼 / 舒服得哼出声"
+    },
+    {
+      "en": "gasp with intense pleasure",
+      "upstream": "被你的高超技巧弄得喘不过气",
+      "recommended": "被你伺候得倒抽一口凉气 / 爽得呼吸一滞"
+    }
+  ],
+  "kinks_and_inclinations": [
+    {
+      "en": "Taking the lead during sex (cn_name)",
+      "source": "database_inclinations.js",
+      "upstream": "前锋",
+      "recommended": "主动掌控 / 掌握节奏"
+    },
+    {
+      "en": "Being dominated is a turn-on (cn_name)",
+      "source": "database_inclinations.js",
+      "upstream": "百依百顺",
+      "recommended": "享受臣服 / 受虐倾向（视原词条名而定）"
+    },
+    {
+      "en": "You love getting splattered with cum.",
+      "source": "database_inclinations.js",
+      "upstream": "你喜欢身上洒满精液。 / 精液荡妇",
+      "recommended": "你最喜欢被精液淋满全身。 / 精液狂热（或保留「精液荡妇」配合角色标签）"
+    },
+    {
+      "en": "You love being aggressive with your lovers.",
+      "source": "database_inclinations.js",
+      "upstream": "你喜欢将拒绝变为同意。（语义偏移）",
+      "recommended": "你喜欢在床上对伴侣强势一点。"
+    },
+    {
+      "en": "Sometimes friends just want to fuck.",
+      "source": "database_inclinations.js",
+      "upstream": "朋友，想操你。这有什么错呢？",
+      "recommended": "有时候朋友之间就是想打一炮，这有什么不对？"
+    }
+  ],
+  "ui_and_dialogue_idioms": [
+    {
+      "en": "on birth control",
+      "source": "EncounterRound",
+      "upstream": "正在节育",
+      "recommended": "吃了避孕药 / 有做避孕"
+    },
+    {
+      "en": "Hold back!",
+      "source": "EncounterRound",
+      "upstream": "忍住！",
+      "recommended": "憋住！ / 忍住别射！"
+    },
+    {
+      "en": "Ask not to use condom",
+      "source": "EncounterRound",
+      "upstream": "说不要用套",
+      "recommended": "商量不戴套 / 提议无套"
+    },
+    {
+      "en": "Are you gonna be a good <<pet>>?",
+      "source": "database_dialogue.js",
+      "upstream": "想成为我的乖<<pet>>了吗？",
+      "recommended": "今天会不会当我的乖<<pet>>啊？"
+    },
+    {
+      "en": "Get it all wet and messy",
+      "source": "database_dialogue.js",
+      "upstream": "对，再往里点（错译）",
+      "recommended": "全弄得又湿又乱 / 狠狠弄湿它"
+    }
+  ]
+}

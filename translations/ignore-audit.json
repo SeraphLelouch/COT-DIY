@@ -1,0 +1,368 @@
+[
+  {
+    "kind": "passage",
+    "target": "StallTrollInspect",
+    "snippet": "Never gonna give you",
+    "reason": "Intentional Rickroll meme lyric reference"
+  },
+  {
+    "kind": "passage",
+    "target": "Start",
+    "snippet": "The Lexend Project Authors",
+    "reason": "Font license copyright notice"
+  },
+  {
+    "kind": "passage",
+    "target": "EventSpringrilSplashPartyKissingBoothIntro",
+    "snippet": "C hickory",
+    "reason": "Intentional English acronym explanation (CHEAP), already followed by Chinese translation"
+  },
+  {
+    "kind": "passage",
+    "target": "EventSportsGameCheerleadingCompetitionSquadRoundSpectate",
+    "snippet": "F K U",
+    "reason": "School acronym cheer chant (FKU)"
+  },
+  {
+    "kind": "passage",
+    "target": "GreekAlphaXiAlphaRushWeekEncounterSell",
+    "snippet": "Alpha Xi Alpha",
+    "reason": "Greek fraternity proper name"
+  },
+  {
+    "kind": "passage",
+    "target": "GreekZetaKappaXiRushWeekEncounterSell",
+    "snippet": "Zeta Kappa Xi",
+    "reason": "Greek fraternity proper name"
+  },
+  {
+    "kind": "passage",
+    "target": "GreekZetaKappaXiRushWeekEncounterSell",
+    "snippet": "Sigma Omicron Theta",
+    "reason": "Greek fraternity proper name"
+  },
+  {
+    "kind": "passage",
+    "target": "HouseAXAMainRoom",
+    "snippet": "Alpha Xi Alphas",
+    "reason": "Greek fraternity proper name"
+  },
+  {
+    "kind": "passage",
+    "target": "HouseZKXMainRoom",
+    "snippet": "Zeta Kappa Xi",
+    "reason": "Greek fraternity proper name"
+  },
+  {
+    "kind": "passage",
+    "target": "DisplayNPCMemories",
+    "snippet": "*",
+    "reason": "Switch-case lookup keys mapped to Chinese display strings"
+  },
+  {
+    "kind": "passage",
+    "target": "MemoryStats",
+    "snippet": "*",
+    "reason": "Switch-case lookup keys mapped to Chinese display strings"
+  },
+  {
+    "kind": "passage",
+    "target": "JTUlt",
+    "snippet": "*",
+    "reason": "Internal shop category ID map (Chinese labels are keys)"
+  },
+  {
+    "kind": "passage",
+    "target": "GiftWidgets",
+    "snippet": "figurines",
+    "reason": "Internal gift category keys mapped to Chinese strings"
+  },
+  {
+    "kind": "passage",
+    "target": "PhoneWidgets",
+    "snippet": "selfie reply",
+    "reason": "Internal phone response tag keys"
+  },
+  {
+    "kind": "passage",
+    "target": "PhoneWidgets",
+    "snippet": "<img src=\"res/img/",
+    "reason": "HTML image path construction"
+  },
+  {
+    "kind": "passage",
+    "target": "PhoneTextMenu",
+    "snippet": "<img src=\"res/img/",
+    "reason": "HTML image path construction"
+  },
+  {
+    "kind": "passage",
+    "target": "ElkbookSelfie",
+    "snippet": "<img src=\"res/img/",
+    "reason": "HTML image path construction"
+  },
+  {
+    "kind": "passage",
+    "target": "EventElkbookElkKnuckleAttempt2",
+    "snippet": "<img src=\"res/img/",
+    "reason": "HTML image path construction"
+  },
+  {
+    "kind": "passage",
+    "target": "EventCampusWalkTollDemandedOralOffer",
+    "snippet": "oral service partner",
+    "reason": "Internal build_encounter endgoal key"
+  },
+  {
+    "kind": "passage",
+    "target": "EventGreekHouseFreeUseOral",
+    "snippet": "oral service partner",
+    "reason": "Internal build_encounter endgoal key"
+  },
+  {
+    "kind": "passage",
+    "target": "CheckNPCSubRules",
+    "snippet": "{text: _link",
+    "reason": "SugarCube macro dynamic link expression"
+  },
+  {
+    "kind": "passage",
+    "target": "StreamingWidgets",
+    "snippet": "half drawn back in a ponytail",
+    "reason": "Internal vtuber hairStyle enum key compared in code"
+  },
+  {
+    "kind": "passage",
+    "target": "EventRiverRatOwnerAddMarbleTablesYes",
+    "snippet": "Marble Top Tables",
+    "reason": "Internal RiverRat upgrade key passed to set_upgrade()"
+  },
+  {
+    "kind": "passage",
+    "target": "EventBootlickerReturnOfTheKing",
+    "snippet": "*",
+    "reason": "Triple-slash developer design comments"
+  },
+  {
+    "kind": "passage",
+    "target": "YourDorm",
+    "snippet": "Test ",
+    "reason": "Developer <<debug>> menu links"
+  },
+  {
+    "kind": "passage",
+    "target": "ClothingDetails",
+    "snippet": "ClothingItem Class",
+    "reason": "Developer/debug clothing inspector dialog"
+  },
+  {
+    "kind": "passage",
+    "target": "GlobalWidgets",
+    "snippet": "brother sister kin",
+    "reason": "Internal kin helper code snippet"
+  },
+  {
+    "kind": "js",
+    "target": "database_events.js",
+    "snippet": "checkvar:",
+    "reason": "JavaScript/SugarCube condition expression"
+  },
+  {
+    "kind": "js",
+    "target": "database_events.js",
+    "snippet": "simevent:",
+    "reason": "Internal NPC simulation event keys"
+  },
+  {
+    "kind": "js",
+    "target": "database_storyhints.js",
+    "snippet": "displayif:",
+    "reason": "JavaScript/SugarCube condition expression"
+  },
+  {
+    "kind": "js",
+    "target": "database_storyhints.js",
+    "snippet": "setup.",
+    "reason": "JavaScript/SugarCube condition expression in hint tuple"
+  },
+  {
+    "kind": "js",
+    "target": "database_storyhints.js",
+    "snippet": "Object.entries($petitions)",
+    "reason": "JavaScript/SugarCube condition expression in hint tuple"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "Severity:",
+    "reason": "Developer clothing schema validation log messages"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "Note:",
+    "reason": "Developer clothing schema validation log messages"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "not a valid entry",
+    "reason": "Developer clothing schema validation log message"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "sponsor_cn_name",
+    "reason": "Internal English array paired with sponsor_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "thrift design_cn_name",
+    "reason": "Internal English array paired with thrift design_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "planetarium text_cn_name",
+    "reason": "Internal English array paired with planetarium text_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "thrift brand_cn_name",
+    "reason": "Internal English array paired with thrift brand_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "text_cn_name",
+    "reason": "Internal English array paired with text_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "a pair of X's over the nipples",
+    "reason": "Internal English design array paired with design_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_dormstuff.js",
+    "snippet": "*",
+    "reason": "English art/figurine description arrays paired with entity_cn_name/type_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_archetypes.js",
+    "snippet": "cartoon skull and doll's head",
+    "reason": "Internal tattoo template key in archetype DB"
+  },
+  {
+    "kind": "js",
+    "target": "database_books.js",
+    "snippet": "My College Professor Can't Be This Cute!?",
+    "reason": "Book object key (has cn_name sibling on next lines)"
+  },
+  {
+    "kind": "js",
+    "target": "database_books.js",
+    "snippet": "I Have Trouble Interacting With Women",
+    "reason": "Book object key (has cn_name sibling on next lines)"
+  },
+  {
+    "kind": "js",
+    "target": "database_books.js",
+    "snippet": "Yuri Yumi: Friends to...Roommates?",
+    "reason": "Book object key (has cn_name sibling on next lines)"
+  },
+  {
+    "kind": "js",
+    "target": "database_shop.js",
+    "snippet": "\"item\":",
+    "reason": "Internal shop item/outfit lookup key (label is translated)"
+  },
+  {
+    "kind": "js",
+    "target": "people.js",
+    "snippet": "tooltip:",
+    "reason": "Badge tooltips already have cn_name; DisplayNPCWidgets patched to render (_badge.cn_name || _badge.tooltip)"
+  },
+  {
+    "kind": "js",
+    "target": "people.js",
+    "snippet": "St. Owens University Host Club",
+    "reason": "Internal costume lookup key array"
+  },
+  {
+    "kind": "js",
+    "target": "school.js",
+    "snippet": "is_task_available(",
+    "reason": "Internal pledge task lookup key"
+  },
+  {
+    "kind": "js",
+    "target": "genfunc.js",
+    "snippet": "gradient(",
+    "reason": "CSS background gradient value"
+  },
+  {
+    "kind": "js",
+    "target": "macros.js",
+    "snippet": "malformed egoto",
+    "reason": "Developer SugarCube macro error string"
+  },
+  {
+    "kind": "js",
+    "target": "macros.js",
+    "snippet": "a, input, label, select",
+    "reason": "jQuery CSS selector string"
+  },
+  {
+    "kind": "js",
+    "target": "storyfunc.js",
+    "snippet": "<img ",
+    "reason": "HTML image element template"
+  },
+  {
+    "kind": "js",
+    "target": "storyfunc.js",
+    "snippet": "<area ",
+    "reason": "HTML image map area template"
+  },
+  {
+    "kind": "js",
+    "target": "storyfunc.js",
+    "snippet": "nextbaseeventchance",
+    "reason": "Inline JS onclick handler string"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "Emcee Mic",
+    "reason": "Internal sponsor array entry paired with sponsor_cn_name (lines 505-509)"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "Hanna Rd Specialty Drink Co.",
+    "reason": "Internal sponsor/thrift brand array entry paired with *_cn_name"
+  },
+  {
+    "kind": "js",
+    "target": "database_clothes.js",
+    "snippet": "not a valid 'part'",
+    "reason": "Developer clothing schema validation log message"
+  },
+  {
+    "kind": "passage",
+    "target": "EventHangoutStudyAddFuckbuddy",
+    "snippet": "fuckbuddy",
+    "reason": "Internal relationship key inside <<dchangerelationship>> post-hook argument (display text uses _linkname)"
+  },
+  {
+    "kind": "passage",
+    "target": "RelationshipWidgets",
+    "snippet": "crush",
+    "reason": "Internal relationship key check inside <<rellabel>> widget line (hovertip displays setup.Relationships.db[_rel].tooltip)"
+  }
+]

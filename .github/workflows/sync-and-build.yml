@@ -1,0 +1,82 @@
+name: Sync Upstream & Build DIY ModI18N
+
+on:
+  workflow_dispatch:
+    inputs:
+      upstream_tag:
+        description: "Upstream release tag (leave empty for latest)"
+        required: false
+        type: string
+        default: ""
+      publish_release:
+        description: "Create/update a GitHub Release with the built .mod.zip"
+        required: false
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - "translations/**"
+      - "tools/**"
+      - ".github/workflows/sync-and-build.yml"
+  schedule:
+    - cron: "0 4 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync upstream release and re-anchor deltas
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.upstream_tag }}" ]; then
+            npm run sync -- --tag "${{ inputs.upstream_tag }}"
+          else
+            npm run sync -- --latest
+          fi
+
+      - name: Validate merged localization
+        run: npm run validate
+
+      - name: Run completeness audit
+        run: npm run audit
+
+      - name: Build ModI18N DIY package
+        run: npm run build
+
+      - name: Upload build artifacts and reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: ModI18N-diy-build
+          path: |
+            dist/*.mod.zip
+            reports/*.md
+          if-no-files-found: error
+
+      - name: Publish GitHub Release (optional)
+        if: ${{ inputs.publish_release == true }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MOD_ZIP="$(ls dist/ModI18N-*.mod.zip | head -n 1)"
+          BASENAME="$(basename "$MOD_ZIP" .mod.zip)"
+          TAG="${BASENAME#ModI18N-}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$MOD_ZIP" --clobber
+          else
+            gh release create "$TAG" "$MOD_ZIP" \
+              --title "$TAG" \
+              --notes-file reports/migration-report.md
+          fi
