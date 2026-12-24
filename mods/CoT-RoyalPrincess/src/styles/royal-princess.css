@@ -1,0 +1,250 @@
+/* CoT-RoyalPrincess — all selectors scoped with .cotrp- prefix */
+
+.cotrp-card {
+  max-width: 640px;
+  margin: 1.5em auto;
+  padding: 1.5em 1.75em;
+  border-radius: 14px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: linear-gradient(160deg, rgba(46, 26, 71, 0.92), rgba(24, 18, 36, 0.95));
+  color: #f6f0df;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.cotrp-crest {
+  text-align: center;
+  font-size: 2.2em;
+  line-height: 1.1;
+  margin-bottom: 0.25em;
+}
+
+.cotrp-title {
+  text-align: center;
+  margin: 0 0 0.7em;
+  font-size: 1.35em;
+  color: #f3d27a;
+  letter-spacing: 0.04em;
+}
+
+.cotrp-desc,
+.cotrp-story-text {
+  font-size: 0.98em;
+  line-height: 1.7;
+  color: #f0e9d8;
+}
+
+.cotrp-story-text p {
+  margin: 0 0 0.8em;
+}
+
+.cotrp-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.55em;
+  margin: 1em 0 1.25em;
+  padding: 0.85em 1em;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.cotrp-feature {
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+
+.cotrp-feature code {
+  color: #f8de8d;
+  background: rgba(212, 175, 55, 0.14);
+  padding: 0.08em 0.35em;
+  border-radius: 4px;
+}
+
+.cotrp-config-box {
+  margin: 1em 0 1.25em;
+  padding: 0.9em 1em;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.cotrp-config-row {
+  margin-bottom: 0.6em;
+  font-size: 0.93em;
+}
+
+.cotrp-textbox-wrap input[type="text"] {
+  width: 100%;
+  max-width: 280px;
+  margin-top: 0.35em;
+  padding: 0.4em 0.65em;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: rgba(15, 11, 24, 0.9);
+  color: #f8f3e6;
+}
+
+.cotrp-checkbox-row label {
+  cursor: pointer;
+}
+
+.cotrp-config-note {
+  font-size: 0.84em;
+  line-height: 1.5;
+  color: #d9cfb6;
+  margin-top: 0.5em;
+}
+
+.cotrp-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65em;
+  margin-top: 1em;
+}
+
+.cotrp-btn-primary button {
+  background: linear-gradient(135deg, #c99a2e, #8f57b8);
+  color: #fffaf0;
+  border: 1px solid rgba(255, 224, 130, 0.65);
+  border-radius: 8px;
+  padding: 0.55em 1.4em;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.cotrp-btn-primary button:hover {
+  filter: brightness(1.08);
+}
+
+.cotrp-btn-secondary button {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e4dcc8;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  padding: 0.45em 1.2em;
+  font-size: 0.94em;
+  cursor: pointer;
+}
+
+.cotrp-back-link {
+  font-size: 0.88em;
+  margin-top: 0.25em;
+}
+
+/* Sidebar passive badges */
+.cotrp-badge-bar {
+  margin: 0.25em 0 0.45em;
+  width: 100%;
+}
+
+.cotrp-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+  justify-content: center;
+}
+
+.cotrp-badge {
+  font-size: 0.76em;
+  line-height: 1.2;
+  padding: 0.24em 0.58em;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cotrp-badge-royal {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.28), rgba(114, 59, 158, 0.4));
+  border: 1px solid rgba(235, 198, 92, 0.65);
+  color: #fce7a2;
+}
+
+.cotrp-badge-charm {
+  background: linear-gradient(135deg, rgba(226, 97, 170, 0.28), rgba(130, 74, 180, 0.4));
+  border: 1px solid rgba(244, 143, 199, 0.65);
+  color: #ffd5ee;
+}
+
+.cotrp-badge-tip {
+  margin-top: 0.35em;
+  padding: 0.4em 0.55em;
+  border-radius: 6px;
+  font-size: 0.76em;
+  line-height: 1.4;
+  background: rgba(24, 16, 38, 0.94);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  color: #f3e9d2;
+  text-align: left;
+}
+
+.cotrp-mini-badges {
+  background: rgba(114, 59, 158, 0.35);
+  border: 1px solid rgba(235, 198, 92, 0.55);
+  border-radius: 999px;
+  padding: 0.1em 0.4em;
+  margin-left: 0.3em;
+  font-size: 0.8em;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.cotrp-mini-popover {
+  position: fixed;
+  top: 3.2em;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  width: min(92vw, 340px);
+  padding: 0.85em 1em;
+  border-radius: 10px;
+  background: rgba(26, 18, 40, 0.97);
+  border: 1px solid rgba(235, 198, 92, 0.65);
+  color: #f5ecda;
+  font-size: 0.86em;
+  line-height: 1.5;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.cotrp-popover-close {
+  margin-top: 0.6em;
+  padding: 0.25em 0.8em;
+  border-radius: 6px;
+  border: 1px solid rgba(235, 198, 92, 0.5);
+  background: rgba(212, 175, 55, 0.18);
+  color: #fce7a2;
+  cursor: pointer;
+}
+
+/* Non-invasive dialogue easter eggs */
+.cotrp-easter-egg {
+  margin-top: 0.9em;
+  padding: 0.55em 0.8em;
+  border-radius: 8px;
+  font-size: 0.9em;
+  line-height: 1.55;
+  font-style: italic;
+}
+
+.cotrp-egg-duke {
+  background: rgba(212, 175, 55, 0.1);
+  border-left: 3px solid rgba(235, 198, 92, 0.8);
+  color: #f5e6bd;
+}
+
+.cotrp-egg-aura {
+  background: rgba(226, 97, 170, 0.1);
+  border-left: 3px solid rgba(244, 143, 199, 0.78);
+  color: #f7d9eb;
+}
+
+.cotrp-egg-label {
+  display: inline-block;
+  margin-right: 0.5em;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.85em;
+  opacity: 0.92;
+}

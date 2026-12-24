@@ -1,0 +1,50 @@
+:: RoyalIntro [chargen noevents nobr bypassnavoverride]
+<div class="cotrp-card">
+    <div class="cotrp-crest">👑</div>
+    <h2 class="cotrp-title">特殊开局选择 · 皇室公主</h2>
+    <p class="cotrp-desc">
+        检测到你即将开始一段全新的校园生活。<br>
+        是否启用独立拓展 Mod <strong>「英国皇室公主」</strong> 开局？
+    </p>
+    <div class="cotrp-feature-grid">
+        <div class="cotrp-feature"><strong>💰 王室信托</strong>：开局 <code>$50,000</code>，每满 7 天自动汇入 <code>$5,000</code>。</div>
+        <div class="cotrp-feature"><strong>🎭 极致反差</strong>：魅力/学识/艺术/舞蹈拉满，意志力与防备/经验归零。</div>
+        <div class="cotrp-feature"><strong>🎩 公爵之子</strong>：挚友设为知情男性贵族，随行照应且可保留原名。</div>
+        <div class="cotrp-feature"><strong>✨ 天生尤物</strong>：对你有性取向的异性好感与情欲恒定满值。</div>
+    </div>
+    <div class="cotrp-actions">
+        <div class="cotrp-btn-primary"><<button "👑 开启英国皇室公主开局" "RoyalIntroStory">><</button>></div>
+        <div class="cotrp-btn-secondary"><<button "保持原版普通开局" "YourDorm">><<run setup.RoyalPrincess.declineRoyalStart()>><</button>></div>
+    </div>
+</div>
+
+:: RoyalIntroStory [chargen noevents nobr bypassnavoverride]
+<<set _dukeName to "Arthur Cavendish">>
+<<set _keepOrigBff to false>>
+<div class="cotrp-card cotrp-story-card">
+    <div class="cotrp-crest">👑</div>
+    <h2 class="cotrp-title">隐姓埋名 · 象牙塔微服记</h2>
+    <div class="cotrp-story-text">
+        <p>王室为你签发了一份天衣无缝的海外求学档案。从踏入校门这一刻起，你不再是被礼官与卫兵簇拥的殿下，而是一名普通的大学新生——至少，白金汉宫希望你看起来如此。</p>
+        <p>宫廷礼仪、艺术鉴赏与优雅谈吐早已刻进骨子里，可你从未真正上过班、挤过地铁，也不懂普通人世界里那些弯弯绕绕的算计。更麻烦的是，你浑身上下散发出的那种不自知的尊贵与甜美气场，仿佛总在悄悄撩动周围人的心弦……</p>
+        <p>好在青梅竹马的<strong>公爵之子</strong>奉命随行，成了你在这座陌生城市里唯一知道真相的“挚友”。</p>
+    </div>
+
+    <div class="cotrp-config-box">
+        <div class="cotrp-config-row">
+            <label for="cotrp-duke-input"><strong>公爵之子（挚友）姓名：</strong></label>
+            <div class="cotrp-textbox-wrap"><<textbox "_dukeName" _dukeName>></div>
+        </div>
+        <div class="cotrp-config-row cotrp-checkbox-row">
+            <label><<checkbox "_keepOrigBff" false true>> 保留刚才原版设置的挚友姓名</label>
+        </div>
+        <div class="cotrp-config-note">
+            <span>提示：点击下方按钮后将一次性发放 <strong>$50,000</strong>、拉高贵气技能并压低防备技能，并将 19 件精选王室常服与珠宝饰品送达宿舍衣柜。不会干涉原本的恋爱条款或纯 Gay 角色取向。</span>
+        </div>
+    </div>
+
+    <div class="cotrp-actions">
+        <div class="cotrp-btn-primary"><<button "踏入校园 · 开启隐姓埋名生活" "YourDorm">><<run setup.RoyalPrincess.applyRoyalStart(_dukeName, _keepOrigBff)>><</button>></div>
+        <div class="cotrp-back-link"><<link "← 返回身份选择" "RoyalIntro">><</link>></div>
+    </div>
+</div>

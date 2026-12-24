@@ -13,6 +13,8 @@
     "validate": "node tools/validate.mjs",
     "build": "node tools/build.mjs",
     "export-batch": "node tools/export-batch.mjs",
-    "import-batch": "node tools/import-batch.mjs"
+    "import-batch": "node tools/import-batch.mjs",
+    "inspect:royal": "node mods/CoT-RoyalPrincess/scripts/inspect-game.mjs",
+    "build:royal": "node mods/CoT-RoyalPrincess/scripts/build.mjs"
   }
 }

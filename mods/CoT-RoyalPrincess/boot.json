@@ -1,0 +1,30 @@
+{
+  "name": "CoT-RoyalPrincess",
+  "version": "0.1.0",
+  "styleFileList": [
+    "styles/royal-princess.css"
+  ],
+  "scriptFileList_earlyload": [],
+  "scriptFileList_inject_early": [],
+  "scriptFileList_preload": [],
+  "scriptFileList": [
+    "scripts/config.js",
+    "scripts/state-adapter.js",
+    "scripts/royal-setup.js",
+    "scripts/charm-aura.js",
+    "scripts/easter-eggs.js",
+    "scripts/entry-hook.js"
+  ],
+  "tweeFileList": [
+    "passages/RoyalIntro.twee"
+  ],
+  "imgFileList": [],
+  "additionFile": [],
+  "addonPlugin": [],
+  "dependenceInfo": [
+    {
+      "modName": "ModLoader",
+      "version": "^2.31.2"
+    }
+  ]
+}

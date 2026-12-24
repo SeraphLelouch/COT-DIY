@@ -18,6 +18,7 @@ on:
     paths:
       - "translations/**"
       - "tools/**"
+      - "mods/**"
       - ".github/workflows/sync-and-build.yml"
   schedule:
     - cron: "0 4 * * 1"
@@ -56,6 +57,9 @@ jobs:
       - name: Build ModI18N DIY package
         run: npm run build
 
+      - name: Build CoT-RoyalPrincess Mod
+        run: npm run build:royal
+
       - name: Upload build artifacts and reports
         uses: actions/upload-artifact@v4
         with:
@@ -74,10 +78,10 @@ jobs:
           BASENAME="$(basename "$MOD_ZIP" .mod.zip)"
           TAG="${BASENAME#ModI18N-}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "$MOD_ZIP" --clobber
+            gh release upload "$TAG" dist/*.mod.zip --clobber
             gh release edit "$TAG" --notes-file reports/migration-report.md --latest
           else
-            gh release create "$TAG" "$MOD_ZIP" \
+            gh release create "$TAG" dist/*.mod.zip \
               --title "$TAG" \
               --notes-file reports/migration-report.md \
               --latest
