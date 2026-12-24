@@ -12,7 +12,7 @@ on:
         description: "Create/update a GitHub Release with the built .mod.zip"
         required: false
         type: boolean
-        default: false
+        default: true
   push:
     branches: [main]
     paths:
@@ -65,8 +65,8 @@ jobs:
             reports/*.md
           if-no-files-found: error
 
-      - name: Publish GitHub Release (optional)
-        if: ${{ inputs.publish_release == true }}
+      - name: Publish or Update GitHub Release
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.publish_release == true }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -75,8 +75,10 @@ jobs:
           TAG="${BASENAME#ModI18N-}"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$MOD_ZIP" --clobber
+            gh release edit "$TAG" --notes-file reports/migration-report.md --latest
           else
             gh release create "$TAG" "$MOD_ZIP" \
               --title "$TAG" \
-              --notes-file reports/migration-report.md
+              --notes-file reports/migration-report.md \
+              --latest
           fi
